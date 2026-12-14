@@ -96,7 +96,7 @@ def generate_launch_description():
         respawn=True,  # respawn="true" from ROS1
         arguments=["-v=1"],  # Verbosity argument from ROS1
         remappings=[
-            ("pointcloud", "filtered_points"),
+            ("/voxblox_skeletonizer/pointcloud", "filtered_points"),
         ],
         parameters=[{
             # Visualization and frames
